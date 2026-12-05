@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FCFBF8" />
+      <stop offset="55%" stop-color="#F2EEE6" />
+      <stop offset="100%" stop-color="#E4DFD6" />
+    </radialGradient>
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAE4D9" />
+      <stop offset="100%" stop-color="#CCC4B5" />
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AA6E" />
+      <stop offset="50%" stop-color="#B88644" />
+      <stop offset="100%" stop-color="#8A612C" />
+    </linearGradient>
+    <linearGradient id="woodTeak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B98756" />
+      <stop offset="100%" stop-color="#7E5530" />
+    </linearGradient>
+    <linearGradient id="woodWalnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76533B" />
+      <stop offset="100%" stop-color="#452D1E" />
+    </linearGradient>
+    <linearGradient id="steelGrey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7A7872" />
+      <stop offset="100%" stop-color="#4A4843" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#C7BCAE" stroke-width="1.5" opacity="0.7" />
+  <g id="king-bed">
+    
+    <ellipse cx="400" cy="448" rx="275" ry="26" fill="#1C1B19" opacity="0.18" filter="url(#softShadow)" />
+    <rect x="115" y="310" width="85" height="52" rx="5" fill="url(#woodWalnut)" />
+    <rect x="600" y="310" width="85" height="52" rx="5" fill="url(#woodWalnut)" />
+    <rect x="215" y="135" width="370" height="175" rx="14" fill="#DDD4C3" stroke="#C5B9A4" stroke-width="3" />
+    <line x1="400" y1="145" x2="400" y2="280" stroke="#C7BCA8" stroke-width="2" />
+    <rect x="200" y="340" width="400" height="72" rx="6" fill="url(#woodTeak)" />
+    <rect x="225" y="410" width="350" height="24" rx="4" fill="#5D3E25" />
+    <!-- Mattress and Layered Bedding -->
+    <rect x="218" y="275" width="364" height="70" rx="10" fill="#FCFBF8" stroke="#E4DFD6" stroke-width="2" />
+    <rect x="218" y="305" width="364" height="45" rx="8" fill="#E8DFD1" />
+    <rect x="242" y="232" width="142" height="50" rx="12" fill="#F6F4EF" stroke="#DDD5C7" stroke-width="2" />
+    <rect x="416" y="232" width="142" height="50" rx="12" fill="#F6F4EF" stroke="#DDD5C7" stroke-width="2" />
+    <rect x="330" y="246" width="140" height="42" rx="10" fill="#D4AA6E" />
+  
+  </g>
+</svg>

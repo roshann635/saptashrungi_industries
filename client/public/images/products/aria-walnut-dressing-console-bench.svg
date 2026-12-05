@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FCFBF8" />
+      <stop offset="55%" stop-color="#F2EEE6" />
+      <stop offset="100%" stop-color="#E4DFD6" />
+    </radialGradient>
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAE4D9" />
+      <stop offset="100%" stop-color="#CCC4B5" />
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AA6E" />
+      <stop offset="50%" stop-color="#B88644" />
+      <stop offset="100%" stop-color="#8A612C" />
+    </linearGradient>
+    <linearGradient id="woodTeak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B98756" />
+      <stop offset="100%" stop-color="#7E5530" />
+    </linearGradient>
+    <linearGradient id="woodWalnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76533B" />
+      <stop offset="100%" stop-color="#452D1E" />
+    </linearGradient>
+    <linearGradient id="steelGrey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7A7872" />
+      <stop offset="100%" stop-color="#4A4843" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#C7BCAE" stroke-width="1.5" opacity="0.7" />
+  <g id="dressing-console">
+    
+    <ellipse cx="400" cy="448" rx="235" ry="24" fill="#1C1B19" opacity="0.17" filter="url(#softShadow)" />
+    <circle cx="400" cy="175" r="76" fill="#EAE5DB" stroke="url(#brassGrad)" stroke-width="8" />
+    <path d="M 355,145 L 410,200" stroke="#FFFFFF" stroke-width="6" opacity="0.55" stroke-linecap="round" />
+    <rect x="210" y="265" width="380" height="58" rx="6" fill="url(#woodWalnut)" />
+    <rect x="225" y="277" width="166" height="34" rx="4" fill="#6F4C36" />
+    <rect x="409" y="277" width="166" height="34" rx="4" fill="#6F4C36" />
+    <circle cx="308" cy="294" r="5" fill="url(#brassGrad)" />
+    <circle cx="492" cy="294" r="5" fill="url(#brassGrad)" />
+    <rect x="228" y="322" width="16" height="114" rx="3" fill="#452D1E" />
+    <rect x="556" y="322" width="16" height="114" rx="3" fill="#452D1E" />
+    <rect x="295" y="358" width="210" height="44" rx="14" fill="#EAE2D7" stroke="#CFC4B2" stroke-width="2" />
+    <rect x="305" y="396" width="28" height="42" rx="4" fill="#DDD4C3" />
+    <rect x="467" y="396" width="28" height="42" rx="4" fill="#DDD4C3" />
+  
+  </g>
+</svg>

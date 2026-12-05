@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FCFBF8" />
+      <stop offset="55%" stop-color="#F2EEE6" />
+      <stop offset="100%" stop-color="#E4DFD6" />
+    </radialGradient>
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAE4D9" />
+      <stop offset="100%" stop-color="#CCC4B5" />
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AA6E" />
+      <stop offset="50%" stop-color="#B88644" />
+      <stop offset="100%" stop-color="#8A612C" />
+    </linearGradient>
+    <linearGradient id="woodTeak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B98756" />
+      <stop offset="100%" stop-color="#7E5530" />
+    </linearGradient>
+    <linearGradient id="woodWalnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76533B" />
+      <stop offset="100%" stop-color="#452D1E" />
+    </linearGradient>
+    <linearGradient id="steelGrey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7A7872" />
+      <stop offset="100%" stop-color="#4A4843" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#C7BCAE" stroke-width="1.5" opacity="0.7" />
+  <g id="waiting-bench">
+    
+    <ellipse cx="400" cy="448" rx="285" ry="22" fill="#1C1B19" opacity="0.18" filter="url(#softShadow)" />
+    <!-- Heavy Steel Cross Beam and T-Legs -->
+    <rect x="135" y="318" width="530" height="16" rx="4" fill="#2A2926" />
+    <rect x="165" y="334" width="16" height="96" fill="#3C3A36" />
+    <rect x="135" y="422" width="76" height="12" rx="5" fill="#1C1B19" />
+    <rect x="619" y="334" width="16" height="96" fill="#3C3A36" />
+    <rect x="589" y="422" width="76" height="12" rx="5" fill="#1C1B19" />
+    <!-- 3 Perforated Steel Seats with Brass Armrests -->
+    <path d="M 155,212 L 295,212 L 290,308 L 160,308 Z" fill="url(#steelGrey)" stroke="#2A2926" stroke-width="3" />
+    <rect x="155" y="294" width="140" height="24" rx="8" fill="#5A5751" />
+    <path d="M 330,212 L 470,212 L 465,308 L 335,308 Z" fill="url(#steelGrey)" stroke="#2A2926" stroke-width="3" />
+    <rect x="330" y="294" width="140" height="24" rx="8" fill="#5A5751" />
+    <path d="M 505,212 L 645,212 L 640,308 L 510,308 Z" fill="url(#steelGrey)" stroke="#2A2926" stroke-width="3" />
+    <rect x="505" y="294" width="140" height="24" rx="8" fill="#5A5751" />
+    <!-- Brushed Armrests -->
+    <rect x="132" y="255" width="24" height="65" rx="8" fill="url(#brassGrad)" />
+    <rect x="302" y="255" width="22" height="65" rx="8" fill="url(#brassGrad)" />
+    <rect x="476" y="255" width="22" height="65" rx="8" fill="url(#brassGrad)" />
+    <rect x="644" y="255" width="24" height="65" rx="8" fill="url(#brassGrad)" />
+  
+  </g>
+</svg>

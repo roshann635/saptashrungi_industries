@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FCFBF8" />
+      <stop offset="55%" stop-color="#F2EEE6" />
+      <stop offset="100%" stop-color="#E4DFD6" />
+    </radialGradient>
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAE4D9" />
+      <stop offset="100%" stop-color="#CCC4B5" />
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AA6E" />
+      <stop offset="50%" stop-color="#B88644" />
+      <stop offset="100%" stop-color="#8A612C" />
+    </linearGradient>
+    <linearGradient id="woodTeak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B98756" />
+      <stop offset="100%" stop-color="#7E5530" />
+    </linearGradient>
+    <linearGradient id="woodWalnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76533B" />
+      <stop offset="100%" stop-color="#452D1E" />
+    </linearGradient>
+    <linearGradient id="steelGrey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7A7872" />
+      <stop offset="100%" stop-color="#4A4843" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#C7BCAE" stroke-width="1.5" opacity="0.7" />
+  <g id="coffee-table">
+    
+    <ellipse cx="400" cy="442" rx="220" ry="26" fill="#1C1B19" opacity="0.18" filter="url(#softShadow)" />
+    <rect x="235" y="290" width="105" height="142" rx="14" fill="url(#woodWalnut)" />
+    <rect x="460" y="290" width="105" height="142" rx="14" fill="url(#woodWalnut)" />
+    <rect x="335" y="365" width="130" height="8" rx="4" fill="url(#brassGrad)" />
+    <!-- Oval Walnut Apron and Travertine Top -->
+    <ellipse cx="400" cy="285" rx="245" ry="44" fill="url(#woodWalnut)" />
+    <ellipse cx="400" cy="272" rx="238" ry="40" fill="#EFEAE0" stroke="#D7CEBF" stroke-width="3" />
+    <ellipse cx="345" cy="264" rx="34" ry="10" fill="#B88644" />
+    <rect x="420" y="255" width="84" height="14" rx="2" fill="#1C1B19" />
+  
+  </g>
+</svg>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FCFBF8" />
+      <stop offset="55%" stop-color="#F2EEE6" />
+      <stop offset="100%" stop-color="#E4DFD6" />
+    </radialGradient>
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAE4D9" />
+      <stop offset="100%" stop-color="#CCC4B5" />
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AA6E" />
+      <stop offset="50%" stop-color="#B88644" />
+      <stop offset="100%" stop-color="#8A612C" />
+    </linearGradient>
+    <linearGradient id="woodTeak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B98756" />
+      <stop offset="100%" stop-color="#7E5530" />
+    </linearGradient>
+    <linearGradient id="woodWalnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76533B" />
+      <stop offset="100%" stop-color="#452D1E" />
+    </linearGradient>
+    <linearGradient id="steelGrey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7A7872" />
+      <stop offset="100%" stop-color="#4A4843" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#C7BCAE" stroke-width="1.5" opacity="0.7" />
+  <g id="lounge-chair">
+    
+    <ellipse cx="400" cy="450" rx="165" ry="22" fill="#1C1B19" opacity="0.18" filter="url(#softShadow)" />
+    <line x1="265" y1="255" x2="245" y2="432" stroke="url(#brassGrad)" stroke-width="11" stroke-linecap="round" />
+    <line x1="535" y1="255" x2="555" y2="432" stroke="url(#brassGrad)" stroke-width="11" stroke-linecap="round" />
+    <line x1="290" y1="320" x2="295" y2="425" stroke="#8A612C" stroke-width="8" stroke-linecap="round" />
+    <line x1="510" y1="320" x2="505" y2="425" stroke="#8A612C" stroke-width="8" stroke-linecap="round" />
+    <path d="M 285,145 Q 400,130 515,145 L 495,305 Q 400,318 305,305 Z" fill="#9E5734" />
+    <path d="M 302,162 Q 400,150 498,162 L 484,292 Q 400,302 316,292 Z" fill="#B2653E" />
+    <rect x="275" y="295" width="250" height="58" rx="16" fill="#8C4B2B" />
+    <rect x="282" y="288" width="236" height="44" rx="14" fill="#AE613A" />
+    <rect x="242" y="242" width="70" height="16" rx="7" fill="#7D4124" />
+    <rect x="488" y="242" width="70" height="16" rx="7" fill="#7D4124" />
+  
+  </g>
+</svg>

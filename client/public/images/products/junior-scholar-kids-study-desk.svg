@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FCFBF8" />
+      <stop offset="55%" stop-color="#F2EEE6" />
+      <stop offset="100%" stop-color="#E4DFD6" />
+    </radialGradient>
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAE4D9" />
+      <stop offset="100%" stop-color="#CCC4B5" />
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AA6E" />
+      <stop offset="50%" stop-color="#B88644" />
+      <stop offset="100%" stop-color="#8A612C" />
+    </linearGradient>
+    <linearGradient id="woodTeak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B98756" />
+      <stop offset="100%" stop-color="#7E5530" />
+    </linearGradient>
+    <linearGradient id="woodWalnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76533B" />
+      <stop offset="100%" stop-color="#452D1E" />
+    </linearGradient>
+    <linearGradient id="steelGrey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7A7872" />
+      <stop offset="100%" stop-color="#4A4843" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#C7BCAE" stroke-width="1.5" opacity="0.7" />
+  <g id="kids-study">
+    
+    <ellipse cx="400" cy="448" rx="215" ry="22" fill="#1C1B19" opacity="0.16" filter="url(#softShadow)" />
+    <rect x="220" y="135" width="360" height="128" rx="8" fill="#EFEBE2" stroke="#D5CBB9" stroke-width="3" />
+    <rect x="235" y="150" width="155" height="98" rx="6" fill="#FCFBF8" />
+    <rect x="410" y="150" width="155" height="98" rx="6" fill="#173F35" opacity="0.12" />
+    <rect x="195" y="262" width="410" height="24" rx="5" fill="url(#woodTeak)" />
+    <!-- Storage Pedestal and Legs -->
+    <rect x="455" y="286" width="130" height="145" rx="6" fill="#F2ECE0" stroke="#D5CBB9" stroke-width="2" />
+    <rect x="468" y="298" width="104" height="36" rx="4" fill="#B88644" />
+    <rect x="468" y="342" width="104" height="36" rx="4" fill="#D4AA6E" />
+    <rect x="215" y="286" width="20" height="146" rx="4" fill="#7E5530" />
+    <rect x="285" y="315" width="105" height="62" rx="12" fill="#173F35" />
+    <rect x="280" y="370" width="115" height="20" rx="6" fill="#B88644" />
+    <rect x="295" y="390" width="12" height="44" fill="#1C1B19" />
+    <rect x="368" y="390" width="12" height="44" fill="#1C1B19" />
+  
+  </g>
+</svg>

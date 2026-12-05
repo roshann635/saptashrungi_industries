@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FCFBF8" />
+      <stop offset="55%" stop-color="#F2EEE6" />
+      <stop offset="100%" stop-color="#E4DFD6" />
+    </radialGradient>
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAE4D9" />
+      <stop offset="100%" stop-color="#CCC4B5" />
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AA6E" />
+      <stop offset="50%" stop-color="#B88644" />
+      <stop offset="100%" stop-color="#8A612C" />
+    </linearGradient>
+    <linearGradient id="woodTeak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B98756" />
+      <stop offset="100%" stop-color="#7E5530" />
+    </linearGradient>
+    <linearGradient id="woodWalnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76533B" />
+      <stop offset="100%" stop-color="#452D1E" />
+    </linearGradient>
+    <linearGradient id="steelGrey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7A7872" />
+      <stop offset="100%" stop-color="#4A4843" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#C7BCAE" stroke-width="1.5" opacity="0.7" />
+  <g id="steel-storewell">
+    
+    <ellipse cx="400" cy="456" rx="185" ry="20" fill="#1C1B19" opacity="0.2" filter="url(#softShadow)" />
+    <!-- Outer Powder-Coated CRCA Steel Body -->
+    <rect x="255" y="85" width="290" height="350" rx="6" fill="url(#steelGrey)" stroke="#383632" stroke-width="3" />
+    <!-- Left and Right Doors -->
+    <rect x="268" y="98" width="128" height="324" rx="3" fill="#63605A" stroke="#45433E" stroke-width="2" />
+    <rect x="404" y="98" width="128" height="324" rx="3" fill="#63605A" stroke="#45433E" stroke-width="2" />
+    <!-- Chrome Handle and 3-Way Locking Lever -->
+    <rect x="382" y="242" width="10" height="36" rx="3" fill="#D4AA6E" />
+    <rect x="408" y="242" width="10" height="36" rx="3" fill="#D4AA6E" />
+    <circle cx="387" cy="230" r="5" fill="#1C1B19" />
+    <!-- Internal Shelf Silhouette Cue -->
+    <line x1="275" y1="180" x2="388" y2="180" stroke="#7E7B74" stroke-width="1.5" stroke-dasharray="4 4" />
+    <line x1="275" y1="265" x2="388" y2="265" stroke="#7E7B74" stroke-width="1.5" stroke-dasharray="4 4" />
+    <line x1="275" y1="345" x2="388" y2="345" stroke="#7E7B74" stroke-width="1.5" stroke-dasharray="4 4" />
+    <!-- Ventilation Louvers -->
+    <rect x="310" y="114" width="44" height="4" rx="2" fill="#46443F" />
+    <rect x="310" y="124" width="44" height="4" rx="2" fill="#46443F" />
+    <rect x="446" y="114" width="44" height="4" rx="2" fill="#46443F" />
+    <rect x="446" y="124" width="44" height="4" rx="2" fill="#46443F" />
+    <!-- Plinth Base -->
+    <rect x="265" y="435" width="270" height="14" rx="2" fill="#2A2926" />
+  
+  </g>
+</svg>

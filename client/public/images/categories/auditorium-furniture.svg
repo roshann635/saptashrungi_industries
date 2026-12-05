@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <!-- Standard W3C Gaussian Blur Filters -->
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="softShadowLight" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+    
+    <!-- Studio Lighting Backdrop -->
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#F4EFEA" />
+      <stop offset="100%" stop-color="#DDD5C7" />
+    </radialGradient>
+    
+    <!-- Floor Plinth Gradient -->
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E5DDD0" />
+      <stop offset="100%" stop-color="#C2B7A3" />
+    </linearGradient>
+
+    <!-- Metallic Accents -->
+    <linearGradient id="chromeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E8F0" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C99D73" />
+      <stop offset="100%" stop-color="#9A6F45" />
+    </linearGradient>
+  </defs>
+
+  <!-- Studio Floor and Neutral Wall Horizon -->
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#B8AD99" stroke-width="1.5" opacity="0.7" />
+
+  <!-- Vector Model Scene -->
+  <g id="auditorium-scene">
+    
+  <ellipse cx="400" cy="460" rx="290" ry="30" fill="#000" opacity="0.16" filter="url(#softShadow)" />
+  <!-- Chair 1 -->
+  <g transform="translate(190, 130)">
+    <rect x="20" y="50" width="85" height="135" rx="14" fill="#173F35" />
+    <path d="M 25,65 Q 62,45 100,65" stroke="#B58A60" stroke-width="4" fill="none" />
+    <rect x="22" y="165" width="81" height="42" rx="10" fill="#102F29" />
+    <rect x="55" y="200" width="15" height="130" fill="#252925" />
+    <polygon points="30,325 95,325 100,335 25,335" fill="#173F35" />
+    <rect x="10" y="130" width="15" height="65" rx="5" fill="#252925" />
+    <rect x="8" y="125" width="19" height="12" rx="4" fill="#8C6239" />
+  </g>
+  <!-- Chair 2 (Tablet Extended) -->
+  <g transform="translate(340, 130)">
+    <rect x="20" y="50" width="85" height="135" rx="14" fill="#173F35" />
+    <path d="M 25,65 Q 62,45 100,65" stroke="#B58A60" stroke-width="4" fill="none" />
+    <rect x="22" y="165" width="81" height="42" rx="10" fill="#102F29" />
+    <rect x="55" y="200" width="15" height="130" fill="#252925" />
+    <polygon points="30,325 95,325 100,335 25,335" fill="#173F35" />
+    <rect x="10" y="130" width="15" height="65" rx="5" fill="#252925" />
+    <rect x="8" y="125" width="19" height="12" rx="4" fill="#8C6239" />
+    <polygon points="85,130 150,110 145,95 80,115" fill="#F8F6F1" stroke="#CBD5E1" stroke-width="1.5" />
+  </g>
+  <!-- Chair 3 -->
+  <g transform="translate(490, 130)">
+    <rect x="20" y="50" width="85" height="135" rx="14" fill="#173F35" />
+    <path d="M 25,65 Q 62,45 100,65" stroke="#B58A60" stroke-width="4" fill="none" />
+    <rect x="22" y="165" width="81" height="42" rx="10" fill="#102F29" />
+    <rect x="55" y="200" width="15" height="130" fill="#252925" />
+    <polygon points="30,325 95,325 100,335 25,335" fill="#173F35" />
+    <rect x="100" y="130" width="15" height="65" rx="5" fill="#252925" />
+    <rect x="98" y="125" width="19" height="12" rx="4" fill="#8C6239" />
+  </g>
+
+  </g>
+</svg>

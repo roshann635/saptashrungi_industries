@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <!-- Standard W3C Gaussian Blur Filters -->
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="softShadowLight" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+    
+    <!-- Studio Lighting Backdrop -->
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#F4EFEA" />
+      <stop offset="100%" stop-color="#DDD5C7" />
+    </radialGradient>
+    
+    <!-- Floor Plinth Gradient -->
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E5DDD0" />
+      <stop offset="100%" stop-color="#C2B7A3" />
+    </linearGradient>
+
+    <!-- Metallic Accents -->
+    <linearGradient id="chromeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E8F0" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C99D73" />
+      <stop offset="100%" stop-color="#9A6F45" />
+    </linearGradient>
+  </defs>
+
+  <!-- Studio Floor and Neutral Wall Horizon -->
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#B8AD99" stroke-width="1.5" opacity="0.7" />
+
+  <!-- Vector Model Scene -->
+  <g id="scholastic-bench">
+    
+  <ellipse cx="400" cy="460" rx="270" ry="28" fill="#000" opacity="0.15" filter="url(#softShadow)" />
+  <!-- Steel Tubular Frame -->
+  <path d="M 220,440 L 220,240 L 250,220 L 550,220 L 580,240 L 580,440" fill="none" stroke="#173F35" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="220" y1="360" x2="580" y2="360" stroke="#173F35" stroke-width="10" />
+  <!-- Book Storage Wire Rack -->
+  <rect x="240" y="260" width="320" height="40" rx="4" fill="#102F29" opacity="0.8" />
+  <line x1="250" y1="280" x2="550" y2="280" stroke="#B58A60" stroke-width="2" stroke-dasharray="6,4" />
+  <!-- Wooden Desk Top -->
+  <polygon points="170,250 630,250 590,190 210,190" fill="url(#woodGrad)" />
+  <polygon points="170,250 630,250 630,265 170,265" fill="#8C6239" />
+  <line x1="260" y1="205" x2="540" y2="205" stroke="#7A5229" stroke-width="3" stroke-linecap="round" />
+  <!-- Dual Seat Bench -->
+  <polygon points="190,380 610,380 580,330 220,330" fill="url(#woodGrad)" />
+  <polygon points="190,380 610,380 610,392 190,392" fill="#8C6239" />
+  <!-- Ergonomic Curved Backrest -->
+  <polygon points="200,310 600,310 590,270 210,270" fill="url(#woodGrad)" />
+  <polygon points="200,310 600,310 600,318 200,318" fill="#8C6239" />
+  <!-- Rubber Buffer Feet -->
+  <rect x="210" y="435" width="20" height="12" rx="3" fill="#252925" />
+  <rect x="570" y="435" width="20" height="12" rx="3" fill="#252925" />
+
+  </g>
+</svg>

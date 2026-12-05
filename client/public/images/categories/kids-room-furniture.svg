@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <!-- Standard W3C Gaussian Blur Filters -->
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="softShadowLight" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+    
+    <!-- Studio Lighting Backdrop -->
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#F4EFEA" />
+      <stop offset="100%" stop-color="#DDD5C7" />
+    </radialGradient>
+    
+    <!-- Floor Plinth Gradient -->
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E5DDD0" />
+      <stop offset="100%" stop-color="#C2B7A3" />
+    </linearGradient>
+
+    <!-- Metallic Accents -->
+    <linearGradient id="chromeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E8F0" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C99D73" />
+      <stop offset="100%" stop-color="#9A6F45" />
+    </linearGradient>
+  </defs>
+
+  <!-- Studio Floor and Neutral Wall Horizon -->
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#B8AD99" stroke-width="1.5" opacity="0.7" />
+
+  <!-- Vector Model Scene -->
+  <g id="kids-scene">
+    
+  <ellipse cx="400" cy="460" rx="260" ry="26" fill="#000" opacity="0.16" filter="url(#softShadow)" />
+  <!-- Study Desk with Book Hutch -->
+  <rect x="220" y="140" width="360" height="160" rx="8" fill="#173F35" />
+  <rect x="240" y="160" width="140" height="120" rx="4" fill="#F8F6F1" />
+  <rect x="400" y="160" width="160" height="50" rx="4" fill="url(#woodGrad)" />
+  <rect x="400" y="225" width="160" height="55" rx="4" fill="#EAE2D7" />
+  <!-- Writing Desk Top -->
+  <polygon points="180,300 620,300 590,360 210,360" fill="url(#woodGrad)" />
+  <polygon points="180,300 620,300 620,315 180,315" fill="#8C6239" />
+  <!-- Wooden Tapered Legs -->
+  <polygon points="210,315 200,445 220,445 230,315" fill="#173F35" />
+  <polygon points="590,315 600,445 580,445 570,315" fill="#173F35" />
+  <!-- Fun Pastel Ergonomic Stool -->
+  <ellipse cx="400" cy="380" rx="45" ry="14" fill="#B58A60" />
+  <path d="M 370,380 L 350,445 M 430,380 L 450,445" stroke="#102F29" stroke-width="8" stroke-linecap="round" />
+
+  </g>
+</svg>

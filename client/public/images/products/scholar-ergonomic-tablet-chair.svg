@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FCFBF8" />
+      <stop offset="55%" stop-color="#F2EEE6" />
+      <stop offset="100%" stop-color="#E4DFD6" />
+    </radialGradient>
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAE4D9" />
+      <stop offset="100%" stop-color="#CCC4B5" />
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AA6E" />
+      <stop offset="50%" stop-color="#B88644" />
+      <stop offset="100%" stop-color="#8A612C" />
+    </linearGradient>
+    <linearGradient id="woodTeak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B98756" />
+      <stop offset="100%" stop-color="#7E5530" />
+    </linearGradient>
+    <linearGradient id="woodWalnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76533B" />
+      <stop offset="100%" stop-color="#452D1E" />
+    </linearGradient>
+    <linearGradient id="steelGrey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7A7872" />
+      <stop offset="100%" stop-color="#4A4843" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#C7BCAE" stroke-width="1.5" opacity="0.7" />
+  <g id="tablet-chair">
+    
+    <ellipse cx="400" cy="452" rx="165" ry="20" fill="#1C1B19" opacity="0.18" filter="url(#softShadow)" />
+    <!-- Tubular CRCA Powder-Coated Frame -->
+    <path d="M 320,295 L 305,432 M 480,295 L 495,432 M 310,382 L 490,382" stroke="#2D2B27" stroke-width="11" stroke-linecap="round" fill="none" />
+    <!-- Under-Seat Book Wire Basket -->
+    <rect x="325" y="340" width="150" height="32" rx="4" fill="none" stroke="#6B6862" stroke-width="4" />
+    <line x1="355" y1="340" x2="355" y2="372" stroke="#6B6862" stroke-width="2.5" />
+    <line x1="400" y1="340" x2="400" y2="372" stroke="#6B6862" stroke-width="2.5" />
+    <line x1="445" y1="340" x2="445" y2="372" stroke="#6B6862" stroke-width="2.5" />
+    <!-- Molded FRP Seat and Backrest -->
+    <path d="M 315,155 Q 400,142 485,155 L 478,248 Q 400,260 322,248 Z" fill="#1E4B63" />
+    <rect x="305" y="285" width="190" height="30" rx="10" fill="#193E52" />
+    <line x1="345" y1="248" x2="345" y2="290" stroke="#2D2B27" stroke-width="10" />
+    <line x1="455" y1="248" x2="455" y2="290" stroke="#2D2B27" stroke-width="10" />
+    <!-- Flip-Up Tablet Writing Arm -->
+    <path d="M 485,295 L 520,248 L 520,235" stroke="#2D2B27" stroke-width="9" stroke-linecap="round" fill="none" />
+    <rect x="445" y="218" width="145" height="22" rx="6" fill="url(#woodTeak)" stroke="#7E5530" stroke-width="2" />
+  
+  </g>
+</svg>

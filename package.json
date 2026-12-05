@@ -1,0 +1,22 @@
+{
+  "name": "saptashrungi-furniture-monorepo",
+  "version": "1.0.0",
+  "description": "Saptashrungi Furniture — Complete Digital Platform & E-Commerce Quotation System",
+  "private": true,
+  "scripts": {
+    "client": "npm run dev --prefix client",
+    "server": "npm run start --prefix server",
+    "build:client": "npm run build --prefix client",
+    "seed": "npm run seed --prefix server"
+  },
+  "keywords": [
+    "furniture",
+    "manufacturing",
+    "react",
+    "express",
+    "mongodb",
+    "quotations"
+  ],
+  "author": "M/S Saptashrungi Industries",
+  "license": "ISC"
+}

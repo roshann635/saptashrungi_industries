@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <!-- Standard W3C Gaussian Blur Filters -->
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <filter id="softShadowLight" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" />
+    </filter>
+    
+    <!-- Studio Lighting Backdrop -->
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#F4EFEA" />
+      <stop offset="100%" stop-color="#DDD5C7" />
+    </radialGradient>
+    
+    <!-- Floor Plinth Gradient -->
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E5DDD0" />
+      <stop offset="100%" stop-color="#C2B7A3" />
+    </linearGradient>
+
+    <!-- Metallic Accents -->
+    <linearGradient id="chromeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E8F0" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#94A3B8" />
+    </linearGradient>
+
+    <linearGradient id="woodGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C99D73" />
+      <stop offset="100%" stop-color="#9A6F45" />
+    </linearGradient>
+  </defs>
+
+  <!-- Studio Floor and Neutral Wall Horizon -->
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#B8AD99" stroke-width="1.5" opacity="0.7" />
+
+  <!-- Vector Model Scene -->
+  <g id="horizon-wardrobe">
+    
+  <ellipse cx="400" cy="470" rx="270" ry="22" fill="#000" opacity="0.18" filter="url(#softShadow)" />
+  <!-- Outer Box Frame -->
+  <rect x="170" y="70" width="460" height="390" rx="6" fill="#102F29" />
+  <!-- Door 1 Wood -->
+  <rect x="180" y="80" width="140" height="370" rx="3" fill="url(#woodGrad)" />
+  <line x1="305" y1="120" x2="305" y2="380" stroke="#102F29" stroke-width="5" stroke-linecap="round" />
+  <!-- Door 2 Mirror -->
+  <rect x="325" y="80" width="150" height="370" rx="3" fill="#E2E8F0" />
+  <rect x="335" y="90" width="130" height="350" rx="2" fill="#F8FAFC" opacity="0.9" />
+  <polygon points="340,90 380,90 360,440 340,440" fill="#fff" opacity="0.4" />
+  <line x1="465" y1="120" x2="465" y2="380" stroke="#102F29" stroke-width="5" stroke-linecap="round" />
+  <!-- Door 3 Wood -->
+  <rect x="480" y="80" width="140" height="370" rx="3" fill="url(#woodGrad)" />
+  <line x1="495" y1="120" x2="495" y2="380" stroke="#102F29" stroke-width="5" stroke-linecap="round" />
+  <!-- Aluminum Track -->
+  <rect x="170" y="70" width="460" height="15" fill="#1E293B" />
+  <line x1="170" y1="77" x2="630" y2="77" stroke="#B58A60" stroke-width="2" />
+
+  </g>
+</svg>

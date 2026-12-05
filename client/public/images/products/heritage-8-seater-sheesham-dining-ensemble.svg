@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560">
+  <defs>
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8" />
+    </filter>
+    <radialGradient id="studioLighting" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#FCFBF8" />
+      <stop offset="55%" stop-color="#F2EEE6" />
+      <stop offset="100%" stop-color="#E4DFD6" />
+    </radialGradient>
+    <linearGradient id="warmPlinth" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EAE4D9" />
+      <stop offset="100%" stop-color="#CCC4B5" />
+    </linearGradient>
+    <linearGradient id="brassGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AA6E" />
+      <stop offset="50%" stop-color="#B88644" />
+      <stop offset="100%" stop-color="#8A612C" />
+    </linearGradient>
+    <linearGradient id="woodTeak" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B98756" />
+      <stop offset="100%" stop-color="#7E5530" />
+    </linearGradient>
+    <linearGradient id="woodWalnut" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#76533B" />
+      <stop offset="100%" stop-color="#452D1E" />
+    </linearGradient>
+    <linearGradient id="steelGrey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7A7872" />
+      <stop offset="100%" stop-color="#4A4843" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#studioLighting)" />
+  <rect y="420" width="800" height="140" fill="url(#warmPlinth)" />
+  <line x1="0" y1="420" x2="800" y2="420" stroke="#C7BCAE" stroke-width="1.5" opacity="0.7" />
+  <g id="dining-set">
+    
+    <ellipse cx="400" cy="448" rx="285" ry="26" fill="#1C1B19" opacity="0.18" filter="url(#softShadow)" />
+    <rect x="220" y="190" width="64" height="110" rx="8" fill="#DED5C5" />
+    <rect x="368" y="190" width="64" height="110" rx="8" fill="#DED5C5" />
+    <rect x="516" y="190" width="64" height="110" rx="8" fill="#DED5C5" />
+    <rect x="195" y="285" width="22" height="145" rx="3" fill="url(#woodWalnut)" />
+    <rect x="583" y="285" width="22" height="145" rx="3" fill="url(#woodWalnut)" />
+    <rect x="165" y="265" width="470" height="26" rx="4" fill="url(#woodTeak)" />
+    <rect x="172" y="255" width="456" height="14" rx="3" fill="#9E6F45" />
+    <rect x="215" y="275" width="68" height="86" rx="10" fill="#ECE6DA" stroke="#D4C9B7" stroke-width="2" />
+    <rect x="215" y="352" width="68" height="20" rx="4" fill="#DDD4C3" />
+    <line x1="226" y1="372" x2="222" y2="438" stroke="#533825" stroke-width="7" stroke-linecap="round" />
+    <line x1="272" y1="372" x2="276" y2="438" stroke="#533825" stroke-width="7" stroke-linecap="round" />
+    <rect x="366" y="275" width="68" height="86" rx="10" fill="#ECE6DA" stroke="#D4C9B7" stroke-width="2" />
+    <rect x="366" y="352" width="68" height="20" rx="4" fill="#DDD4C3" />
+    <line x1="377" y1="372" x2="373" y2="438" stroke="#533825" stroke-width="7" stroke-linecap="round" />
+    <line x1="423" y1="372" x2="427" y2="438" stroke="#533825" stroke-width="7" stroke-linecap="round" />
+    <rect x="517" y="275" width="68" height="86" rx="10" fill="#ECE6DA" stroke="#D4C9B7" stroke-width="2" />
+    <rect x="517" y="352" width="68" height="20" rx="4" fill="#DDD4C3" />
+    <line x1="528" y1="372" x2="524" y2="438" stroke="#533825" stroke-width="7" stroke-linecap="round" />
+    <line x1="574" y1="372" x2="578" y2="438" stroke="#533825" stroke-width="7" stroke-linecap="round" />
+  
+  </g>
+</svg>
