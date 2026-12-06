@@ -251,23 +251,23 @@ const ProductsPage = () => {
               )}
             </div>
 
-            <div className="flex items-center gap-3 w-full md:w-auto justify-between md:justify-end">
+            <div className="flex flex-wrap items-center gap-2 sm:gap-3 w-full md:w-auto justify-between md:justify-end">
               <button
                 type="button"
                 onClick={() => setMobileFilterOpen(!mobileFilterOpen)}
-                className="lg:hidden inline-flex items-center gap-1.5 px-4 py-2 text-sm font-semibold rounded-xl bg-stone border border-taupe text-espresso"
+                className="lg:hidden inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 text-sm font-semibold rounded-xl bg-stone border border-taupe text-espresso shrink-0"
               >
                 <SlidersHorizontal className="w-4 h-4" />
                 <span>Filters {selectedCategory || selectedFloor ? '(Active)' : ''}</span>
               </button>
 
-              <div className="flex items-center gap-2">
-                <ArrowUpDown className="w-4 h-4 text-muted hidden sm:block" />
+              <div className="flex items-center gap-2 min-w-0 max-w-full flex-1 sm:flex-initial justify-end">
+                <ArrowUpDown className="w-4 h-4 text-muted hidden sm:block shrink-0" />
                 <select
                   value={sortBy}
                   onChange={(e) => setSortBy(e.target.value)}
                   aria-label="Sort products"
-                  className="px-3 py-2 text-sm bg-stone rounded-xl border border-taupe text-espresso focus:outline-none focus:border-brass"
+                  className="w-full sm:w-auto min-w-0 max-w-full px-2.5 sm:px-3 py-2 text-sm bg-stone rounded-xl border border-taupe text-espresso focus:outline-none focus:border-brass"
                 >
                   <option value="newest">Showroom Curated</option>
                   <option value="price-asc">Price: Low to High</option>

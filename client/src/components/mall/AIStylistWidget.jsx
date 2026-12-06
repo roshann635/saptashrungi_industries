@@ -1,5 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   Sparkles, X, Send, MessageSquare, Bookmark, Check,
@@ -33,6 +33,8 @@ const AIStylistWidget = () => {
 
   const { getWhatsAppLink } = useSite();
   const { isPinned, togglePin, openTourModal, openSpaceModal } = useMoodboard();
+  const location = useLocation();
+  const hasStickyPdpBar = location.pathname.startsWith('/products/') && location.pathname !== '/products';
 
   useEffect(() => {
     if (!open) return;
@@ -146,7 +148,11 @@ const AIStylistWidget = () => {
     : 'Hello Saptashrungi Industries, I would like project guidance & factory-direct quotation details.';
 
   return (
-    <div className="fixed bottom-20 lg:bottom-6 right-4 sm:right-6 z-40 flex flex-col items-end gap-2.5">
+    <div
+      className={`fixed right-4 sm:right-6 z-40 flex flex-col items-end gap-2.5 ${
+        hasStickyPdpBar ? 'bottom-20 lg:bottom-6' : 'bottom-5 lg:bottom-6'
+      }`}
+    >
       <AnimatePresence>
         {open && (
           <motion.section
@@ -156,7 +162,7 @@ const AIStylistWidget = () => {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 14, scale: 0.95 }}
             transition={{ duration: 0.22 }}
-            className="w-[calc(100vw-2rem)] sm:w-[400px] max-h-[76vh] bg-ivory rounded-3xl border border-hairline shadow-2xl flex flex-col overflow-hidden"
+            className="w-[calc(100vw-2rem)] sm:w-[400px] max-h-[min(74dvh,540px)] bg-ivory rounded-3xl border border-hairline shadow-2xl flex flex-col overflow-hidden"
           >
             {/* Header */}
             <div className="bg-charcoal text-ivory px-5 py-4 flex items-center justify-between">

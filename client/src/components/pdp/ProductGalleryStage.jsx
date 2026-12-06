@@ -87,26 +87,30 @@ const ProductGalleryStage = ({
             role="tab"
             aria-selected={viewMode === 'gallery'}
             onClick={() => setViewMode('gallery')}
-            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-colors cursor-pointer ${
+            className={`inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold transition-colors cursor-pointer ${
               viewMode === 'gallery'
                 ? 'bg-espresso text-ivory'
                 : 'text-espresso/75 hover:bg-stone'
             }`}
           >
-            <ZoomIn className="w-3.5 h-3.5" /> Studio View
+            <ZoomIn className="w-3.5 h-3.5" />
+            <span className="sm:hidden">Studio</span>
+            <span className="hidden sm:inline">Studio View</span>
           </button>
           <button
             type="button"
             role="tab"
             aria-selected={viewMode === 'spin360'}
             onClick={() => setViewMode('spin360')}
-            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-colors cursor-pointer ${
+            className={`inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold transition-colors cursor-pointer ${
               viewMode === 'spin360'
                 ? 'bg-espresso text-ivory'
                 : 'text-espresso/75 hover:bg-stone'
             }`}
           >
-            <RotateCw className="w-3.5 h-3.5" /> 360° Spin
+            <RotateCw className="w-3.5 h-3.5" />
+            <span className="sm:hidden">360°</span>
+            <span className="hidden sm:inline">360° Spin</span>
           </button>
           <button
             type="button"
@@ -117,13 +121,15 @@ const ProductGalleryStage = ({
                 setArNoticeOpen(true);
               }
             }}
-            className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold transition-colors cursor-pointer ${
+            className={`inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold transition-colors cursor-pointer ${
               viewMode === 'ar'
                 ? 'bg-brass text-ivory'
                 : 'bg-brass/15 text-espresso hover:bg-brass hover:text-ivory'
             }`}
           >
-            <Smartphone className="w-3.5 h-3.5" /> View in Room (AR)
+            <Smartphone className="w-3.5 h-3.5" />
+            <span className="sm:hidden">AR View</span>
+            <span className="hidden sm:inline">View in Room (AR)</span>
           </button>
         </div>
 
@@ -216,7 +222,7 @@ const ProductGalleryStage = ({
                   }}
                   className="w-4/5 h-4/5 object-contain transition-transform duration-75"
                 />
-                <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex items-center gap-3 bg-espresso/90 text-ivory px-4 py-1.5 rounded-full text-[11px] font-semibold shadow-lg">
+                <div className="absolute bottom-3 left-1/2 -translate-x-1/2 max-w-[92%] flex items-center gap-2 sm:gap-3 bg-espresso/90 text-ivory px-3 sm:px-4 py-1.5 rounded-full text-[10px] sm:text-[11px] font-semibold shadow-lg whitespace-nowrap">
                   <RotateCw className="w-3.5 h-3.5 text-brass-light" />
                   <span>Drag or slide to orbit ({Math.round(((spinAngle % 360) + 360) % 360)}°)</span>
                   <input

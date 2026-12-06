@@ -153,36 +153,35 @@ const Navbar = () => {
 
       {/* Main Sticky Mall Navbar */}
       <header
-        className={`sticky top-0 z-40 transition-all duration-300 ${
+        className={`sticky top-0 z-40 h-16 flex items-center transition-all duration-300 ${
           scrolled
-            ? 'bg-ivory/95 backdrop-blur-md shadow-md py-2.5 border-b border-hairline'
-            : 'bg-ivory py-3.5 border-b border-hairline'
+            ? 'bg-ivory/95 backdrop-blur-md shadow-md border-b border-hairline'
+            : 'bg-ivory border-b border-hairline'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-3">
+        <div className="relative w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-6 xl:px-8 flex items-center justify-between gap-2 lg:gap-3">
           {/* Brand Logo */}
-          <Link to="/" className="flex flex-col group shrink-0">
-            <div className="flex items-center gap-1.5 sm:gap-2">
-              <span className="font-heading text-lg sm:text-2xl font-extrabold tracking-tight text-charcoal group-hover:text-bronze transition-colors">
+          <Link to="/" className="flex flex-col group min-w-0 shrink">
+            <div className="flex items-center gap-1 sm:gap-1.5 min-w-0">
+              <span className="font-heading text-[13px] min-[375px]:text-[15px] sm:text-xl lg:text-lg xl:text-2xl font-extrabold tracking-tight text-charcoal group-hover:text-bronze transition-colors truncate">
                 SAPTASHRUNGI
               </span>
-              <span className="font-heading text-lg sm:text-2xl font-semibold text-bronze">
+              <span className="font-heading text-[13px] min-[375px]:text-[15px] sm:text-xl lg:text-lg xl:text-2xl font-semibold text-bronze shrink-0">
                 FURNITURE
               </span>
             </div>
-            <span className="text-[9px] sm:text-[10px] uppercase tracking-[0.18em] text-steel -mt-0.5 font-semibold truncate max-w-[200px] sm:max-w-none">
+            <span className="hidden min-[360px]:block text-[8px] min-[375px]:text-[9px] sm:text-[10px] uppercase tracking-[0.1em] sm:tracking-[0.18em] text-steel -mt-0.5 font-semibold truncate">
               M/S Saptashrungi Industries &bull; Virtual Mall
             </span>
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center space-x-1" aria-label="Showroom Floor Navigation">
+          <nav className="hidden lg:flex items-center lg:space-x-0.5 xl:space-x-1 shrink-0" aria-label="Showroom Floor Navigation">
             {navLinks.map((link) => {
               if (link.hasMegaMenu) {
                 return (
                   <div
                     key={link.name}
-                    className="relative"
                     onMouseEnter={() => setFloorsMenuOpen(true)}
                     onMouseLeave={() => setFloorsMenuOpen(false)}
                   >
@@ -190,7 +189,7 @@ const Navbar = () => {
                       type="button"
                       onClick={() => setFloorsMenuOpen((prev) => !prev)}
                       aria-expanded={floorsMenuOpen}
-                      className={`inline-flex items-center gap-1 px-3 py-2 text-sm font-semibold rounded-lg transition-colors cursor-pointer ${
+                      className={`inline-flex items-center gap-1 lg:px-2 xl:px-3 py-2 lg:text-xs xl:text-sm font-semibold rounded-lg transition-colors whitespace-nowrap cursor-pointer ${
                         location.pathname === '/'
                           ? 'text-charcoal font-bold'
                           : 'text-charcoal/80 hover:text-charcoal'
@@ -213,7 +212,7 @@ const Navbar = () => {
                           animate={{ opacity: 1, y: 0 }}
                           exit={{ opacity: 0, y: 6 }}
                           transition={{ duration: 0.18 }}
-                          className="absolute left-0 top-full mt-1 w-[92vw] max-w-[840px] bg-ivory rounded-3xl shadow-2xl border border-hairline p-6 z-50"
+                          className="absolute left-1/2 -translate-x-1/2 top-full mt-1 w-[min(94vw,840px)] bg-ivory rounded-3xl shadow-2xl border border-hairline p-6 z-50"
                         >
                           <div className="flex items-center justify-between pb-3 mb-4 border-b border-hairline">
                             <span className="text-xs uppercase font-bold tracking-widest text-bronze">
@@ -276,7 +275,7 @@ const Navbar = () => {
                 <Link
                   key={link.name}
                   to={link.path}
-                  className={`px-3 py-2 text-sm font-semibold rounded-lg transition-colors ${
+                  className={`lg:px-2 xl:px-3 py-2 lg:text-xs xl:text-sm font-semibold rounded-lg transition-colors whitespace-nowrap ${
                     isActive
                       ? 'text-charcoal font-bold bg-stone'
                       : 'text-charcoal/80 hover:text-charcoal hover:bg-stone/70'
@@ -289,15 +288,15 @@ const Navbar = () => {
           </nav>
 
           {/* Right Action Controls */}
-          <div className="flex items-center gap-1.5 sm:gap-2.5">
+          <div className="flex items-center gap-0.5 min-[375px]:gap-1 sm:gap-2 shrink-0">
             {/* Visual Predictive Search */}
-            <div ref={searchContainerRef} className="relative">
+            <div ref={searchContainerRef} className="sm:relative">
               <button
                 type="button"
                 onClick={() => setSearchOpen((prev) => !prev)}
                 aria-label="Search Furniture Catalogue"
                 aria-expanded={searchOpen}
-                className="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 rounded-full bg-stone border border-hairline text-charcoal hover:border-bronze transition-colors cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-2 sm:px-3.5 py-1.5 sm:py-2 rounded-full bg-stone border border-hairline text-charcoal hover:border-bronze transition-colors cursor-pointer"
               >
                 <Search className="w-4 h-4 text-bronze" />
                 <span className="hidden xl:inline text-xs text-steel font-medium">
@@ -312,7 +311,7 @@ const Navbar = () => {
                     animate={{ opacity: 1, y: 0, scale: 1 }}
                     exit={{ opacity: 0, y: 6, scale: 0.98 }}
                     transition={{ duration: 0.16 }}
-                    className="fixed sm:absolute left-4 right-4 sm:left-auto sm:right-0 top-[106px] sm:top-full sm:mt-2 sm:w-[440px] bg-ivory rounded-2xl border border-hairline shadow-2xl p-4 z-50"
+                    className="absolute left-3 right-3 sm:left-auto sm:right-0 top-full mt-3 sm:mt-2 sm:w-[440px] bg-ivory rounded-2xl border border-hairline shadow-2xl p-4 z-50"
                   >
                     <form onSubmit={handleSearchSubmit} className="relative">
                       <Search className="w-4 h-4 text-steel absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -407,10 +406,10 @@ const Navbar = () => {
               type="button"
               onClick={() => setDrawerOpen(true)}
               aria-label={`Open Project Shortlist Drawer (${totalUnits} units)`}
-              className="relative p-2 text-charcoal hover:text-bronze rounded-full hover:bg-stone transition-colors cursor-pointer"
+              className="relative p-1.5 sm:p-2 text-charcoal hover:text-bronze rounded-full hover:bg-stone transition-colors cursor-pointer"
               title="Showroom Shortlist / Quote Builder"
             >
-              <Bookmark className="w-5 h-5" />
+              <Bookmark className="w-4 h-4 sm:w-5 sm:h-5" />
               {totalUnits > 0 && (
                 <span className="absolute -top-0.5 -right-0.5 bg-charcoal text-bronze-light font-bold text-[10px] px-1 min-w-[18px] h-[18px] rounded-full flex items-center justify-center border border-bronze tabular-nums">
                   {totalUnits}
@@ -422,10 +421,10 @@ const Navbar = () => {
             <Link
               to="/request-quote"
               aria-label={`Quote Cart (${itemCount} items)`}
-              className="relative p-2 text-charcoal hover:text-bronze rounded-full hover:bg-stone transition-colors"
+              className="relative p-1.5 sm:p-2 text-charcoal hover:text-bronze rounded-full hover:bg-stone transition-colors"
               title="Quote Cart"
             >
-              <ShoppingBag className="w-5 h-5" />
+              <ShoppingBag className="w-4 h-4 sm:w-5 sm:h-5" />
               {itemCount > 0 && (
                 <span className="absolute -top-0.5 -right-0.5 bg-bronze text-ivory font-bold text-[10px] w-4.5 h-4.5 rounded-full flex items-center justify-center shadow-xs tabular-nums">
                   {itemCount}
@@ -434,7 +433,7 @@ const Navbar = () => {
             </Link>
 
             {/* Bulk / Project Quote CTA */}
-            <div className="hidden sm:block">
+            <div className="hidden md:block lg:hidden xl:block">
               <Button to="/request-quote" variant="primary" size="sm">
                 Quote Cart
               </Button>
@@ -444,10 +443,10 @@ const Navbar = () => {
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="lg:hidden p-2 rounded-lg text-charcoal hover:bg-stone focus:outline-none cursor-pointer"
+              className="lg:hidden p-1.5 sm:p-2 rounded-lg text-charcoal hover:bg-stone focus:outline-none cursor-pointer"
               aria-label="Toggle Navigation Menu"
             >
-              {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+              {mobileMenuOpen ? <X className="w-5 h-5 sm:w-6 sm:h-6" /> : <Menu className="w-5 h-5 sm:w-6 sm:h-6" />}
             </button>
           </div>
         </div>

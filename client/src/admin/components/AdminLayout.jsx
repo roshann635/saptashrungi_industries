@@ -117,7 +117,7 @@ const AdminLayout = () => {
       </aside>
 
       {/* Main Content Viewport */}
-      <div className="flex-1 lg:ml-64 flex flex-col min-h-screen">
+      <div className="flex-1 min-w-0 lg:ml-64 flex flex-col min-h-screen">
         {/* Top bar */}
         <header className="h-16 bg-white border-b border-beige px-4 sm:px-8 flex items-center justify-between sticky top-0 z-30 shadow-sm">
           <div className="flex items-center gap-4">

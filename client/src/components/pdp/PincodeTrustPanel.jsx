@@ -69,11 +69,11 @@ const PincodeTrustPanel = ({ warrantyYears = 5 }) => {
             onChange={(e) => setPincode(e.target.value.replace(/\D/g, ''))}
             placeholder="e.g. 411035 or 431136"
             aria-label="Enter 6-digit delivery pincode"
-            className="flex-1 px-3 py-2 text-xs bg-stone rounded-xl border border-hairline focus:outline-none focus:border-bronze font-semibold tracking-wider tabular-nums"
+            className="min-w-0 flex-1 px-3 py-2 text-xs bg-stone rounded-xl border border-hairline focus:outline-none focus:border-bronze font-semibold tracking-wider tabular-nums"
           />
           <button
             type="submit"
-            className="px-4 py-2 bg-charcoal text-ivory rounded-xl text-xs font-bold hover:bg-bronze transition-colors cursor-pointer"
+            className="px-3 sm:px-4 py-2 bg-charcoal text-ivory rounded-xl text-xs font-bold hover:bg-bronze transition-colors cursor-pointer shrink-0"
           >
             Check
           </button>

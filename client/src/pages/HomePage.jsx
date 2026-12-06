@@ -187,11 +187,11 @@ const HomePage = () => {
           </div>
 
           {/* World Switcher Indicator Pills */}
-          <div className="flex flex-col gap-2 max-w-xs w-full lg:w-72">
+          <div className="flex flex-col gap-2 w-full lg:w-72">
             <span className="text-[10px] font-bold uppercase tracking-widest text-bronze-light">
               Showcasing Wing ({heroWorldIdx + 1} / {HERO_WORLDS.length})
             </span>
-            <div className="space-y-1.5">
+            <div className="grid grid-cols-3 lg:grid-cols-1 gap-1.5">
               {HERO_WORLDS.map((world, idx) => {
                 const isActive = idx === heroWorldIdx;
                 return (
@@ -199,16 +199,16 @@ const HomePage = () => {
                     key={world.id}
                     type="button"
                     onClick={() => setHeroWorldIdx(idx)}
-                    className={`w-full text-left px-3.5 py-2 rounded-xl border backdrop-blur-md transition-all cursor-pointer ${
+                    className={`w-full text-left px-2.5 sm:px-3.5 py-2 rounded-xl border backdrop-blur-md transition-all cursor-pointer ${
                       isActive
                         ? 'bg-charcoal/90 border-bronze text-ivory shadow-lg'
-                        : 'bg-charcoal/45 border-white/15 text-ivory/70 hover:text-ivory'
+                        : 'bg-charcoal/45 border-white/15 text-ivory/75 hover:text-ivory'
                     }`}
                   >
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-bronze-light block">
-                      {world.label}
+                    <span className="text-[9px] sm:text-[10px] font-bold uppercase tracking-wider text-bronze-light block truncate">
+                      {world.id === 'office' ? 'Floor 1 • Office' : world.id === 'campus' ? 'Floor 2 • Campus' : 'Floor 3 • Home'}
                     </span>
-                    <span className="text-[11px] line-clamp-1 block">{world.caption}</span>
+                    <span className="hidden lg:block text-[11px] line-clamp-1">{world.caption}</span>
                   </button>
                 );
               })}
@@ -312,7 +312,7 @@ const HomePage = () => {
               isEven ? 'bg-ivory' : 'bg-stone'
             }`}
           >
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 lg:space-y-12">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 lg:pr-16 2xl:pr-8 space-y-10 lg:space-y-12">
               {/* Floor Masthead */}
               <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
                 <div className="max-w-2xl">

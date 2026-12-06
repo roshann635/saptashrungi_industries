@@ -74,7 +74,7 @@ const ElevatorRail = () => {
       {/* Desktop Sticky Right Elevator Rail */}
       <nav
         aria-label="Showroom Floor Elevator Navigation"
-        className="hidden lg:flex fixed right-4 xl:right-6 top-1/2 -translate-y-1/2 z-30 flex-col items-center gap-1.5 bg-ivory/92 backdrop-blur-md border border-hairline rounded-full py-3 px-1.5 shadow-lg"
+        className="hidden lg:flex fixed right-3 xl:right-5 top-1/2 -translate-y-1/2 z-30 flex-col items-center gap-1.5 bg-ivory/92 backdrop-blur-md border border-hairline rounded-full py-3 px-1.5 shadow-lg"
       >
         <span className="text-[9px] font-bold uppercase tracking-widest text-steel mb-1 px-1">
           Floor
@@ -114,7 +114,7 @@ const ElevatorRail = () => {
       {/* Mobile & Tablet Compact Floor Jumper */}
       <nav
         aria-label="Mobile Showroom Floor Switcher"
-        className="lg:hidden sticky top-[60px] z-30 bg-ivory/95 backdrop-blur-md border-b border-hairline px-3 py-2 shadow-2xs"
+        className="lg:hidden sticky top-16 z-30 bg-ivory/95 backdrop-blur-md border-b border-hairline px-3 py-2 shadow-2xs"
       >
         <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar">
           <span className="text-[10px] font-bold uppercase tracking-wider text-steel shrink-0 mr-1">

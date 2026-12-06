@@ -49,25 +49,27 @@ const ShopTheRoomVignette = ({ vignette, products = [] }) => {
   return (
     <div className="space-y-4">
       {/* Interactive Full-Width Room Stage */}
-      <div className="relative rounded-3xl overflow-hidden border border-hairline bg-[#EAE5DB] shadow-md aspect-[16/10] sm:aspect-[16/9]">
-        {!imgLoaded && <div className="absolute inset-0 skeleton-shimmer" aria-hidden="true" />}
+      <div className="relative rounded-3xl border border-hairline bg-[#EAE5DB] shadow-md aspect-[16/10] sm:aspect-[16/9]">
+        <div className="absolute inset-0 overflow-hidden rounded-3xl">
+          {!imgLoaded && <div className="absolute inset-0 skeleton-shimmer" aria-hidden="true" />}
 
-        <img
-          src={imgSrc}
-          alt={`${vignette.title} — ${vignette.floorLabel}`}
-          loading="lazy"
-          onLoad={() => setImgLoaded(true)}
-          onError={() => {
-            if (vignette.fallbackImage && imgSrc !== vignette.fallbackImage) {
-              setImgSrc(vignette.fallbackImage);
-            } else {
-              setImgLoaded(true);
-            }
-          }}
-          className={`w-full h-full object-cover transition-opacity duration-500 ${
-            imgLoaded ? 'opacity-100' : 'opacity-0'
-          }`}
-        />
+          <img
+            src={imgSrc}
+            alt={`${vignette.title} — ${vignette.floorLabel}`}
+            loading="lazy"
+            onLoad={() => setImgLoaded(true)}
+            onError={() => {
+              if (vignette.fallbackImage && imgSrc !== vignette.fallbackImage) {
+                setImgSrc(vignette.fallbackImage);
+              } else {
+                setImgLoaded(true);
+              }
+            }}
+            className={`w-full h-full object-cover transition-opacity duration-500 ${
+              imgLoaded ? 'opacity-100' : 'opacity-0'
+            }`}
+          />
+        </div>
 
         {/* Top Vignette Tag */}
         <div className="absolute top-3 left-3 sm:top-5 sm:left-5 flex flex-wrap items-center gap-2 z-10 pointer-events-none">
@@ -87,8 +89,13 @@ const ShopTheRoomVignette = ({ vignette, products = [] }) => {
           const prod = resolveProduct(spot.productSlug);
           if (!prod) return null;
           const isActive = activeHotspotId === spot.id;
-          const alignRight = spot.x > 56;
-          const alignTop = spot.y > 54;
+          const horizontalClass =
+            spot.x > 62
+              ? 'right-0 mr-2'
+              : spot.x < 38
+              ? 'left-0 ml-2'
+              : 'left-1/2 -translate-x-1/2';
+          const alignTop = spot.y > 52;
 
           return (
             <div
@@ -96,7 +103,7 @@ const ShopTheRoomVignette = ({ vignette, products = [] }) => {
               style={{ left: `${spot.x}%`, top: `${spot.y}%` }}
               className="absolute -translate-x-1/2 -translate-y-1/2 z-20"
               onMouseEnter={() => {
-                if (window.innerWidth >= 768) setActiveHotspotId(spot.id);
+                if (window.innerWidth >= 1024) setActiveHotspotId(spot.id);
               }}
             >
               <button
@@ -121,7 +128,7 @@ const ShopTheRoomVignette = ({ vignette, products = [] }) => {
                 </span>
               </button>
 
-              {/* Desktop Floating Mini-Card */}
+              {/* Laptop & Desktop Floating Mini-Card */}
               <AnimatePresence>
                 {isActive && (
                   <motion.div
@@ -129,9 +136,9 @@ const ShopTheRoomVignette = ({ vignette, products = [] }) => {
                     animate={{ opacity: 1, y: 0, scale: 1 }}
                     exit={{ opacity: 0, y: 4, scale: 0.96 }}
                     transition={{ duration: 0.16 }}
-                    className={`hidden md:block absolute z-30 w-80 bg-ivory/98 backdrop-blur-md rounded-2xl border border-hairline shadow-2xl p-4 text-left ${
-                      alignRight ? 'right-0 mr-2' : 'left-0 ml-2'
-                    } ${alignTop ? 'bottom-11' : 'top-11'}`}
+                    className={`hidden lg:block absolute z-30 w-80 bg-ivory/98 backdrop-blur-md rounded-2xl border border-hairline shadow-2xl p-4 text-left ${horizontalClass} ${
+                      alignTop ? 'bottom-11' : 'top-11'
+                    }`}
                   >
                     <div className="flex items-start justify-between gap-2">
                       <div className="flex items-center gap-2.5 min-w-0">
@@ -272,7 +279,7 @@ const ShopTheRoomVignette = ({ vignette, products = [] }) => {
         </div>
 
         {activeHotspot && activeProduct && (
-          <div className="md:hidden mt-3 pt-3 border-t border-hairline flex flex-col gap-3">
+          <div className="lg:hidden mt-3 pt-3 border-t border-hairline flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
             <div className="flex items-center gap-3">
               <img
                 src={activeProduct.images?.[0]?.url || `/images/products/${activeProduct.slug}.svg`}

@@ -65,9 +65,9 @@ const Footer = () => {
         </div>
 
         {/* Main Columns */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-6 xl:gap-10 pb-12 border-b border-white/10">
           {/* Col 1: Brand & Contact */}
-          <div className="lg:col-span-2 space-y-4">
+          <div className="lg:col-span-4 min-w-0 space-y-4">
             <div className="flex flex-col">
               <span className="font-heading text-2xl font-bold tracking-wider text-ivory">
                 SAPTASHRUNGI <span className="text-bronze-light">FURNITURE</span>
@@ -94,7 +94,7 @@ const Footer = () => {
           </div>
 
           {/* Col 2: Quick Links */}
-          <div className="space-y-4">
+          <div className="lg:col-span-2 min-w-0 space-y-4">
             <h4 className="font-heading text-base font-bold text-bronze-light uppercase tracking-wider">
               Showroom Wings
             </h4>
@@ -138,7 +138,7 @@ const Footer = () => {
           </div>
 
           {/* Col 3: Categories */}
-          <div className="space-y-4">
+          <div className="lg:col-span-3 min-w-0 space-y-4">
             <h4 className="font-heading text-base font-bold text-bronze-light uppercase tracking-wider">
               12 Divisions
             </h4>
@@ -162,7 +162,7 @@ const Footer = () => {
           </div>
 
           {/* Col 4: Verified Showroom & Factory Locations with Google Maps */}
-          <div className="space-y-4">
+          <div className="lg:col-span-3 min-w-0 space-y-4">
             <h4 className="font-heading text-base font-bold text-bronze-light uppercase tracking-wider">
               Verified Locations
             </h4>
@@ -193,9 +193,10 @@ const Footer = () => {
                 </a>
                 <a
                   href={`mailto:${settings.email}`}
-                  className="flex items-center gap-1.5 text-ivory/80 hover:text-ivory mt-1"
+                  className="flex items-start gap-1.5 text-ivory/80 hover:text-ivory mt-1 min-w-0"
                 >
-                  <Mail className="w-3.5 h-3.5 text-bronze" /> {settings.email}
+                  <Mail className="w-3.5 h-3.5 text-bronze shrink-0 mt-0.5" />
+                  <span className="break-all min-w-0">{settings.email}</span>
                 </a>
               </div>
             </div>
